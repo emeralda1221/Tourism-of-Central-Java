@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hidden Tourism of Central Java — Story Map</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <div class="panel" id="panel">
+    <div class="masthead">
+      <div class="masthead-art">
+        <svg viewBox="0 0 400 140" width="100%" height="140" preserveAspectRatio="none">
+          <polygon points="0,140 60,55 110,100 170,30 230,95 290,50 340,100 400,70 400,140" fill="#274A38"/>
+          <polygon points="0,140 90,90 150,120 210,70 260,110 330,80 400,110 400,140" fill="#2F5941" opacity="0.85"/>
+        </svg>
+      </div>
+      <div class="masthead-inner">
+        <div class="eyebrow">Story Map — Jawa Tengah</div>
+        <h1 class="title">Hidden Tourism<br>of <span class="em">Central Java</span></h1>
+        <p class="subtitle">Lima wajah alam Jawa Tengah yang jarang muncul di linimasa — dari puncak berkabut, teluk tersembunyi, curug rahasia, kawah yang masih berdesir, hingga hutan yang menjaga semuanya tetap hidup.</p>
+      </div>
+    </div>
+    <div class="chapters" id="chapters"></div>
+    <div class="sources">
+      <h4>Sumber</h4>
+      <ol>
+        <li>detik Travel — 12 Tempat Wisata Alam Tersembunyi di Jawa Tengah (2026)</li>
+        <li>Radar Tegal / Radar CBS — pantai hidden gem Kebumen & Cilacap</li>
+        <li>jatengkita.id & jatengnews.id — peta destinasi wisata tirta & air terjun Jateng</li>
+        <li>acc.co.id & jnoun-studio.com — wisata alam tersembunyi Jawa Tengah</li>
+        <li>semarangzoo.com — rekomendasi wisata alam belum banyak diketahui</li>
+      </ol>
+      <div class="caveat">⚠️ Koordinat berbasis lokasi desa/kecamatan dari liputan media, bukan survei GPS lapangan. Sebagian lokasi (mis. Nusakambangan, Petungkriyono) minim sinyal & fasilitas — siapkan uang tunai, fisik prima, dan cek akses terkini sebelum berangkat.</div>
+    </div>
+  </div>
+  <div class="mapwrap">
+    <div id="map"></div>
+    <div class="legend" id="legend"><h5>Kategori</h5></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
